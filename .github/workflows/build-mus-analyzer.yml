@@ -63,6 +63,7 @@ jobs:
         python3 ${{ runner.temp }}/third-party-licenses/collect.py \
           -o ${{ runner.temp }}/puzzle-webapp/packages/mus-analyzer/public/licenses.txt \
           ${{ runner.temp }}/puzzle-webapp/packages/mus-analyzer \
+          ${{ runner.temp }}/puzzle-webapp/packages/mus-analyzer/solver \
           ${{ runner.temp }}/cspuz_core
 
         git diff --exit-code HEAD -- pnpm-lock.yaml packages/mus-analyzer/solver/Cargo.lock
